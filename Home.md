@@ -1,5 +1,5 @@
- ## JimmyCraft's project WCH-USB@mBusSTM32USB  &emsp;&emsp;&emsp;  <img src="https://i.imgur.com/xJBHLFT.jpg" width="64"> <br>
- *Welcome to the wiki!* 😍 
+ ## JimmyCraft's project WCH-USB@mBusSTM32USB wiki  &emsp;&emsp;&emsp;  <img src="https://i.imgur.com/xJBHLFT.jpg" width="64"> <br>
+ <br>
   
   🔈 0715 Updates: <br>
 >- Update circuit layout in hardware. <br>
