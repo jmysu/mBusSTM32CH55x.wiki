@@ -7,5 +7,5 @@ Welcome to the mBusSTM32USB wiki!
   Finally, add the HID+CDC project that monitoring HID traffics with USB-CDC serial.<br>
   
   <img src="./pic/mBusSTM32CH55x_0715Top.jpg" width=40% >  <img src="./pic/mBusSTM32Ch55x_0715Bottom.jpg" width=40% > <br>
-
+ ![](./pic/mBusSTM32CH55x_0715Top.jpg)
   <br>
