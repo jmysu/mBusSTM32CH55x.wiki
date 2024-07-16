@@ -6,8 +6,8 @@
     - Add more CH55x USB projects (USB Control/Interrupt/Bulk transfer w/ PlatformIO-WCH51) in firmware folder. <br>
       Also attached the pyUSB Host test jig for individual testing in each folder (NEED _libUSB_ as USB driver). <br>
       Finally, add the HID+CDC project that monitoring HID traffics with USB-CDC serial.<br>
-  
-      <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32CH55x_0715Top.jpg"> 
-      <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32CH55x_0715Bottom.jpg)" width=40% > <br>
+  ![](https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32CH55x_0715Top.jpg)
+  ![](https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32CH55x_0715Bottom.jpg)
+      
  
   <br>
