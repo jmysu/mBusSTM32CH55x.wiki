@@ -7,8 +7,8 @@
 >   Also attached the pyUSB Host test jig for individual testing in each folder (NEED _libUSB_ as USB driver). <br>
 >   Finally, add the HID+CDC project that monitoring HID traffics with USB-CDC serial.<br>
 
-![1](https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32CH55x_0715Top.jpg) 
-![2](https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32Ch55x_0715Bottom.jpg)
+![](https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32CH55x_0715Top.jpg width=40%) 
+![](https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32Ch55x_0715Bottom.jpg)
   
       
  
