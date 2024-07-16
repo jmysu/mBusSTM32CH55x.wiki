@@ -1,7 +1,6 @@
-![](https://hackmd.io/favicon.png)Welcome to the mBusSTM32USB wiki!
+ Welcome to the mBusSTM32USB wiki!
+ 吉米匠作 JimmyCraft Projects 
+ JimmyCraft ![](https://i.imgur.com/xJBHLFT.jpg =64x64)
 
-    <title>
-        吉米匠作 JimmyCraft Projects - HackMD
-    </title>
-    <link rel="icon" type="image/png" href="https://hackmd.io/favicon.png">
-    <link rel="apple-touch-icon" href="https://hackmd.io/apple-touch-icon.png">
+=== License: GPL v3  
+    
