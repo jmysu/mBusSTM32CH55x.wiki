@@ -12,7 +12,7 @@
 >
 > The CDC+HID project cdcHID-Mon also put into PlatformIO folder, take a look :eyes:
 >
->   <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcHID0716busHund.jpg" width=35%>&emsp;&emsp;&emsp;    
-    <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcHID0716.jpg" width=45%>      
+>   <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcHID0716busHund.jpg" width=35%>&emsp;&emsp;&emsp; <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcHID0716.jpg" width=45%>      <br>
+>
 
   < br>
