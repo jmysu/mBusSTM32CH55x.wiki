@@ -9,7 +9,7 @@
 
  
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32CH55x_0715Top.jpg" width=40%>
- <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32CH55x_0715Bottom.jpg" width=40%>
+ <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32Ch55x_0715Bottom.jpg" width=40%>
         
  
   <br>
