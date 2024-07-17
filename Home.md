@@ -1,6 +1,7 @@
  ## JimmyCraft's project WCH-USB@mBusSTM32USB wiki  &emsp;&emsp;&emsp;  <img src="https://i.imgur.com/xJBHLFT.jpg" width="64"> <br>
  <br>
-    
+ 運行USB 徑由四脈  主脈#控制# 再有_中斷_ 又有_批量_ 終為_實時_
+ <br>
   🔈 0715 Updates: <br>
 >- Update circuit layout in hardware. <br>
 >- Add more CH55x USB projects (USB Control/Interrupt/Bulk transfer w/ PlatformIO-WCH51) in firmware folder. <br>
