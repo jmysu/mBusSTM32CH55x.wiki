@@ -3,10 +3,10 @@
  運行**USB** 徑由四脈: 主脈**控制** 並可**中斷** 又有**批量** 偶為**同步** <br>
  若欲成功 毋須自宮 熟習本法 脈脈暢通 😄 <br>
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/USBtransfer.jpg" width=40%> <br>
-> [Control Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBlinky_Cntrl.MCS51) hidBlinky_Cntrl<br>
-  [INT Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT.WCH51) hidBridge_INT<br>
-  [Bulk Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_Bulk.WCH51) hidBridge_Bulk<br>
-  [CDC CMDs](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/cdcCMD.WCH51) cdcCMDs <br>
+> [Control Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBlinky_Cntrl.MCS51) hidBlinky_Cntrl, Control transfer to start/stop LED blinking.<br>
+  [INT Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT.WCH51) hidBridge_INT, Interrupt transfer to control LED<br>
+  [Bulk Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_Bulk.WCH51) hidBridge_Bulk, Bulk transfer to control LED<br>
+  [CDC CMDs](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/cdcCMD.WCH51) cdcCMDs, A cdc-serial Commander!<br>
 
   <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/BlinkyUSBcapture.jpg" width=30%> 
   <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcCMDs.jpg" width=30%>
