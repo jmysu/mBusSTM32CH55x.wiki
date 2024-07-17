@@ -21,14 +21,14 @@
 >  &emsp; Also attached the pyUSB Host test jig for individual testing in each folder (NEED _libUSB_ as USB driver). <br>
 >  &emsp; Finally, add the HID+CDC project that monitoring HID traffics with USB-CDC serial.<br>
 >
->   <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32CH55x_0715Top.jpg" width=40%>&emsp;&emsp;&emsp;
->   <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32Ch55x_0715Bottom.jpg" width=40%>
+>    <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32CH55x_0715Top.jpg" width=40%>&emsp;&emsp;&emsp;
+>    <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/mBusSTM32Ch55x_0715Bottom.jpg" width=40%>
 >
-><br>
+> <br>  
 >
 >- The CDC+HID project **cdcHID-Mon** had been kept into PlatformIO folder, _Take a look_ :eyes: [projects folder](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51)<br>
 >  Thanks USB-IAD, finally combined HID&CDC into one device w/ [IAD](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-interface-association-descriptor) <br>
-
+>
 >   <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcHID0716busHund.jpg" width=40%>&emsp;&emsp;&emsp; <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcHID0716.jpg" width=50%>      <br>
 >   Test with "Bus Hund"(left), "pyUSB"(right) (Need _libUSB_ driver)<br>
 ><br>
