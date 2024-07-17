@@ -4,8 +4,7 @@
  若欲成功 毋須自宮 熟習本法 脈通即可 😄 <br>
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/USBtransfer.jpg" width=40%> <br>
 > [Control Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBlinky_Cntrl.MCS51) hidBlinky_Cntrl<br>
-  [INT Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT.MCS51) hidBridge_INT<br>
-  [INT Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT.WCH51)
+  [INT Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT.WCH51) hidBridge_INT<br>
   [Bulk Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_Bulk.WCH51) hidBridge_Bulk<br>
 
  <br>
