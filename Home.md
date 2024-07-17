@@ -3,14 +3,12 @@
  運行USB 徑由四脈: 主脈**控制** 並可**中斷** 又有**批量** 偶為**同步** <br>
  若欲成功 毋須自宮 熟習本法 脈通即可 😄 <br>
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/USBtransfer.jpg" width=40%> <br>
-> [Control Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBlinky_Cntrl.MCS51) PlatformIO.MCS51/Blinky_Cntrl<br>
-  [INT Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT.MCS51) PlatformIO.MCS51/hidBridge_INT<br>
-  [Bulk Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_Bulk.MCS51) PlatformIO.MCS51/hidBridge_Bulk<br>
+> [Control Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBlinky_Cntrl.MCS51) hidBlinky_Cntrl<br>
+  [INT Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT.MCS51) hidBridge_INT<br>
+  [Bulk Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_Bulk.WCH51) hidBridge_Bulk<br>
 
  <br>
  <br>
-
-  🔈 0715 Updates: <br>
 >- Update circuit layout in hardware. <br>
 >- Add more CH55x USB projects (USB Control/Interrupt/Bulk transfer w/ PlatformIO-WCH51) in firmware folder. <br>
 >  &emsp; Also attached the pyUSB Host test jig for individual testing in each folder (NEED _libUSB_ as USB driver). <br>
