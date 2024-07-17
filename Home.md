@@ -13,7 +13,7 @@
 ><br>
 >
 >- The CDC+HID project cdcHID-Mon also kept into PlatformIO folder, _Take a look_ :eyes: [projects folder](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51)<br>
->  Thanks  USB-IAD, finally combined HID & CDC w/ [IAD](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-interface-association-descriptor) <br>
+>  Thanks USB-IAD, finally combined HID&CDC into one device w/ [IAD](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-interface-association-descriptor) <br>
 >   <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcHID0716busHund.jpg" width=40%>&emsp;&emsp;&emsp; <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcHID0716.jpg" width=50%>      <br>
 ><br>
  
