@@ -3,9 +3,9 @@
  運行USB 徑由四脈: 主脈**控制** 並可**中斷** 又有**批量** 偶為**同步** <br>
  若欲成功 毋須自宮 熟習本法 脈通即可 😄 <br>
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/USBtransfer.jpg" width=40%> <br>
-> [Control Transfer Ex.](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBlinky_Cntrl.MCS51)Blinky_Cntrl<br>
-  [INT Transfer Ex.](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT..MCS51)hidBridge_INT<br>
-  [Bulk Transfer Ex.](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT..MCS51)hidBridge_Bulk<br>
+> [Control Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBlinky_Cntrl.MCS51) PlatformIO.MCS51/Blinky_Cntrl<br>
+  [INT Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT.MCS51) PlatformIO.MCS51/hidBridge_INT<br>
+  [Bulk Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_Bulk.MCS51) PlatformIO.MCS51/hidBridge_Bulk<br>
 
  <br>
  <br>
