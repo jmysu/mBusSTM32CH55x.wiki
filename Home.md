@@ -1,6 +1,6 @@
  ## JimmyCraft's project WCH-USB@mBusSTM32USB wiki  &emsp;&emsp;&emsp;  <img src="https://i.imgur.com/xJBHLFT.jpg" width="64"> <br>
  <br>
-  ![](blob/main/pic/8964.jpeg)
+  ![](./blob/main/pic/8964.jpeg)
 
   🔈 0715 Updates: <br>
 >- Update circuit layout in hardware. <br>
