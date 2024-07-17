@@ -9,6 +9,8 @@
 
  <br>
  <br>
+
+**Update** :speaker:
 >- Update circuit layout in hardware. <br>
 >- Add more CH55x USB projects (USB Control/Interrupt/Bulk transfer w/ PlatformIO-WCH51) in firmware folder. <br>
 >  &emsp; Also attached the pyUSB Host test jig for individual testing in each folder (NEED _libUSB_ as USB driver). <br>
