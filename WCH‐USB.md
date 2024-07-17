@@ -8,6 +8,8 @@
   [Bulk Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_Bulk.WCH51) hidBridge_Bulk<br>
 
   <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/BlinkyUSBcapture.jpg" width=30%>
+  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcCMDs.jpg" width=30%>
+
 
  <br>
  <br>
