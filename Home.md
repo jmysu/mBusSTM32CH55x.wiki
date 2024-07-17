@@ -1,7 +1,6 @@
  ## JimmyCraft's project WCH-USB@mBusSTM32USB wiki  &emsp;&emsp;&emsp;  <img src="https://i.imgur.com/xJBHLFT.jpg" width="64"> <br>
  <br>
-  ![test](https://github.com/jmysu/mBusSTM32USB/blob/main/pic/8964.jpeg) 
-
+    
   🔈 0715 Updates: <br>
 >- Update circuit layout in hardware. <br>
 >- Add more CH55x USB projects (USB Control/Interrupt/Bulk transfer w/ PlatformIO-WCH51) in firmware folder. <br>
