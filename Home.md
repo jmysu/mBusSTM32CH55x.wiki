@@ -1,6 +1,8 @@
  ## JimmyCraft's project WCH-USB@mBusSTM32USB wiki  &emsp;&emsp;&emsp;  <img src="https://i.imgur.com/xJBHLFT.jpg" width="64"> <br>
+
+ 運行USB 徑由四脈  主脈**控制** 再有**中斷** 又有**批量** 終為**實時**
+
  <br>
- 運行USB 徑由四脈  主脈#控制# 再有_中斷_ 又有_批量_ 終為_實時_
  <br>
   🔈 0715 Updates: <br>
 >- Update circuit layout in hardware. <br>
