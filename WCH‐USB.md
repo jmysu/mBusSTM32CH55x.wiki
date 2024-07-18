@@ -4,6 +4,7 @@
  若欲成功 毋須自宮 熟習本法 脈脈暢通 😄 <br>
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/USBtransfer.jpg" width=40%>  <br>
 
+ 說四為零 論一實二 虛虛實實 實實虛虛 ❓😄 <br>  
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/CH554EP0.jpg" width=45%>  
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/CH554EP123.jpg" width=45%> <br>
 
