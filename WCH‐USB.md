@@ -3,9 +3,11 @@
  運行**USB** 徑由四脈: 主脈**控制** 並可**中斷** 又有**批量** 偶為**同步** <br>
  若欲成功 毋須自宮 熟習本法 脈脈暢通 😄 <br>
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/USBtransfer.jpg" width=40%>  <br>
+ <br>
 
- 說四為零 論一實二 虛虛實實 實實虛虛 ❓😄 <br>  
+ 說四為零 論一實二 虛虛實實 實實虛虛 (習慣就好)❓😄 <br>  
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/CH554EP0.jpg" width=45%> <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/CH554EP123.jpg" width=45%> <br>
+<br>
 
 > [Control Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBlinky_Cntrl.MCS51) hidBlinky_Cntrl, Control transfer to start/stop LED blinking.<br>
   [INT Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT.WCH51) hidBridge_INT, Interrupt transfer to control LED.<br>
