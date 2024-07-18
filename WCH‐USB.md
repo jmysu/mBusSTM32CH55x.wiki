@@ -1,11 +1,11 @@
  ## JimmyCraft's project WCH-USB@mBusSTM32USB wiki  &emsp;&emsp;&emsp;  <img src="https://i.imgur.com/xJBHLFT.jpg" width="64"> <br>
 
  運行**USB** 徑由四脈: 主脈**控制** 並可**中斷** 又有**批量** 偶為**同步** <br>
- 若欲成功 毋須自宮 熟習本法 脈脈暢通 😄 <br>
+ (若欲成功 毋須自宮 熟習本法 脈脈暢通) 😄 <br>
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/USBtransfer.jpg" width=40%>  <br>
  <br>
 
- 說四為零 論一實二 虛虛實實 實實虛虛 &emsp; (習慣就好)❗😄   
+ 說四為零 論一實二 虛虛實實 實實虛虛 &emsp; (習慣就好)❗   
  <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/CH554EP0.jpg" width=45%> <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/CH554EP123.jpg" width=45%> <br>
 <br>
 
