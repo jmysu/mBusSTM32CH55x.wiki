@@ -13,6 +13,7 @@
   [INT Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_INT.WCH51) hidBridge_INT, Interrupt transfer to control LED.<br>
   [Bulk Transfer ](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/hidBridge_Bulk.WCH51) hidBridge_Bulk, Bulk transfer to control LED.<br>
   [CDC CMDs](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/cdcCMD.WCH51) cdcCMDs, A cdc-serial Commander!<br>
+  [CDC Template](https://github.com/jmysu/mBusSTM32USB/tree/main/firmware/PlatformIO.MCS51/cdcTemplate.WCH51) cdcTemplate, A cdc enabled template project, with touch key!<br>
 >
 > <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/BlinkyUSBcapture.jpg" width=30%> &emsp; <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcCMDs.jpg" width=50%>
 
