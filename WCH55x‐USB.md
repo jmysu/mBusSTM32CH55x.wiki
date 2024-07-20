@@ -37,7 +37,7 @@
 >  Thanks USB-IAD, finally combined HID&CDC into one device w/ [IAD](https://learn.microsoft.com/en-us/windows-hardware/drivers/usbcon/usb-interface-association-descriptor) <br>
 >
 >   <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcHID0716busHund.jpg" width=40%>&emsp;&emsp;&emsp; <img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcHID0716.jpg" width=50%>      <br>
->   Test with "Bus Hund"(left), "pyUSB"(right) (Need _libUSB_ driver)<br>
+>   Test with "Bus Hound"(left), "pyUSB"(right) (Need _libUSB_ driver)<br>
 ><br>
 
  
