@@ -1,4 +1,4 @@
- ## JimmyCraft's project WCH-USB@mBusSTM32USB wiki    <br>
+ ## JimmyCraft's project WCH55x-USB@mBusSTM32USB wiki    <br>
  ❗ CH55x==(551|552|554) & !=559 ❗<br>
 
  運行**USB** 徑由四脈: 主脈**控制** 並可**中斷** 又有**批量** 偶為**同步** <br>
