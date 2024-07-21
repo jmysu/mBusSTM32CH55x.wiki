@@ -11,6 +11,6 @@ Welcome to the mBusSTM32USB wiki! &emsp;&emsp;&emsp; <img src="https://i.imgur.c
 <br>
 
 >Desktop-PC USB driver related: <br>
-[LibUSB driver](https://libusb.info/) <br>
+[libUSB driver](https://libusb.info/) <br>
 [pyUSB tutorial (PYTHON)](https://github.com/pyusb/pyusb/blob/master/docs/tutorial.rst) <br>
 <br>
