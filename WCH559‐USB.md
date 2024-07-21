@@ -3,5 +3,5 @@
 <br>
 
 >Ported Toyoshim chlib project into PlatformIO <br>
-[original project](https://github.com/toyoshim/chlib) SDCC makefile project for CH559 Peripheral Library <br>
-[chlib559 PlatformIO ported](https://github.com/jmysu/mBusSTM32CH55x/tree/main/firmware/PlatformIO.MCS51/chLib559.MCS51) CH559 Peripheral Library ported for PlatformIO. <br>
+[original project](https://github.com/toyoshim/chlib) SDCC makefile for CH559 Peripheral Library <br>
+[chlib559 PlatformIO ported](https://github.com/jmysu/mBusSTM32CH55x/tree/main/firmware/PlatformIO.MCS51/chLib559.MCS51) CH559 Peripheral Library w/  PlatformIO. <br>
