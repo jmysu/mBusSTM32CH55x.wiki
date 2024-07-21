@@ -8,3 +8,9 @@ Welcome to the mBusSTM32USB wiki! &emsp;&emsp;&emsp; <img src="https://i.imgur.c
 >Windows tool for USB traffic: <br>
 [Bus Hound](https://perisoft.net/bushound/) <br>
 [WireShark](https://www.wireshark.org/) <br>
+<br>
+
+>PC USB driver related:
+[Lib USB driver](https://libusb.info/) <br>
+[pyUSB tutorial (PYTHON)](https://github.com/pyusb/pyusb/blob/master/docs/tutorial.rst) <br>
+<br>
