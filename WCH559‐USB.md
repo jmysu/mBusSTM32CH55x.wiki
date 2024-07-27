@@ -7,7 +7,7 @@
 [[chLib559 PlatformIO]](https://github.com/jmysu/mBusSTM32CH55x/tree/main/firmware/PlatformIO.MCS51/chLib559.MCS51) **CH559 Peripheral Library** w/  PlatformIO. <br>
 [[CH559 Doc English]](https://kprasadvnsi.github.io/CH559_Doc_English/docs/1-overview/) <br>
 
->[[豊四季タイニーBASIC確定版]](https://vintagechips.wordpress.com/2015/12/06/%E8%B1%8A%E5%9B%9B%E5%AD%A3%E3%82%BF%E3%82%A4%E3%83%8B%E3%83%BCbasic%E7%A2%BA%E5%AE%9A%E7%89%88/) **TTBasic** port to CH559 w/ _USBCDC_ at firmware folder:[here](https://github.com/jmysu/mBusSTM32CH55x/tree/main/firmware/PlatformIO.MCS51/cdcTTBasic559.MCS51)<br>
+>[[豊四季タイニーBASIC確定版]](https://vintagechips.wordpress.com/2015/12/06/%E8%B1%8A%E5%9B%9B%E5%AD%A3%E3%82%BF%E3%82%A4%E3%83%8B%E3%83%BCbasic%E7%A2%BA%E5%AE%9A%E7%89%88/) **TTBasic** port to CH559 w/ _USBCDC_ at firmware folder [here](https://github.com/jmysu/mBusSTM32CH55x/tree/main/firmware/PlatformIO.MCS51/cdcTTBasic559.MCS51) <br>
 ><img src="https://github.com/jmysu/mBusSTM32USB/blob/main/pic/cdcTTBasic0727.jpg"> <br>
 
 <br>
