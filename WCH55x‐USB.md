@@ -41,6 +41,8 @@
 ><br>
 
  
-❗Attention: _The CH55x series chip are **made in China**! Do **NOT** recommend to beginners, as there is **LITTLE** English info available._
+❗Attention❗<br>
+>_The CH55x series chip are **made in China**! Do **NOT** recommend to beginners, as there is **LITTLE** English info available._
+><br>
 
  
