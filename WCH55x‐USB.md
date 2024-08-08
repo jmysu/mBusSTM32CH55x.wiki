@@ -47,6 +47,6 @@
 
 ---
 ## Reference: <br>
-[Blinklabs Examples](https://github.com/Blinkinlabs/ch554_sdcc/tree/master/examples) <br>
+[Blinklabs ch554 SDCC Examples](https://github.com/Blinkinlabs/ch554_sdcc/tree/master/examples) <br>
 
  
