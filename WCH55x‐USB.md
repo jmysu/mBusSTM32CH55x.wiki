@@ -45,4 +45,8 @@
 >_The CH55x series chip are **made in China**! Do **NOT** recommend to beginners, as there is **LITTLE** English info available._
 ><br>
 
+---
+## Reference: <br>
+[Blinklabs Examples](https://github.com/Blinkinlabs/ch554_sdcc/tree/master/examples) <br>
+
  
